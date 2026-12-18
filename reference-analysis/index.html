@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reference analysis: workload and time views</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Pretendard,-apple-system,"Segoe UI",sans-serif;color:#333;background:#fff;display:flex;flex-direction:column;height:100vh}
+header{padding:20px 28px 0;border-bottom:1px solid #e5e5e5}
+h1{font-size:20px;margin:0 0 4px;color:#000}
+p{margin:0 0 14px;font-size:13px;color:#666}
+.tabs{display:flex;gap:4px}
+.tab{border:0;background:none;padding:10px 16px;font-size:14px;color:#666;cursor:pointer;border-bottom:2px solid transparent}
+.tab.on{color:#000;border-bottom-color:#46648c}
+.note{margin:0 0 14px;padding:10px 14px;font-size:13px;color:#333;background:#f6f6f6;border:1px solid #e5e5e5;border-radius:8px}
+iframe{flex:1;border:0;width:100%}
+</style></head><body>
+<header>
+<h1>Reference analysis: workload and time views</h1>
+<p>Notes from studying how four products show workload and time, written while designing a workload view for an internal workflow tool. Company names and project details in the screenshots are replaced with sample text.</p>
+<div class="note">Note: some text in the screenshots was overwritten to maintain company confidentiality. Any unusual fonts, sizes or spacing in those images come from that replacement, not from the original products.</div>
+<div class="tabs" role="tablist"><button role="tab" data-src="notes/asana.html" class="tab on">Asana</button><button role="tab" data-src="notes/monday.html" class="tab">monday.com</button><button role="tab" data-src="notes/productive.html" class="tab">Productive</button><button role="tab" data-src="notes/swarmia.html" class="tab">Swarmia</button></div>
+</header>
+<iframe id="v" src="notes/asana.html" title="note"></iframe>
+<script>
+const v=document.getElementById('v');
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+b.classList.add('on');v.src=b.dataset.src;});
+</script></body></html>
